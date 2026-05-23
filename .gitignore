@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+venv/
+node_modules/
+dist/
+*.db
+logs/
+.DS_Store
+*.egg-info/
+CODEBASE_EXPLAINED.md
+agents.db
+.claude/
+start_backend.ps1
+start_frontend.ps1

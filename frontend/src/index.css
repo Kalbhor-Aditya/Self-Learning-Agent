@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: #0f1117;
+    color: #e2e8f0;
+    font-family: Inter, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #161b27; }
+  ::-webkit-scrollbar-thumb { background: #475569; border-radius: 3px; }
+}
+
+@layer components {
+  .card { @apply bg-[#1c2333] border border-slate-700/50 rounded-xl p-4; }
+  .btn-primary { @apply bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-ghost { @apply hover:bg-slate-700/50 text-slate-300 hover:text-white px-3 py-1.5 rounded-lg text-sm transition-colors; }
+  .btn-danger { @apply bg-red-600/20 hover:bg-red-600/30 text-red-400 border border-red-500/30 px-3 py-1.5 rounded-lg text-sm transition-colors; }
+  .btn-success { @apply bg-green-600/20 hover:bg-green-600/30 text-green-400 border border-green-500/30 px-3 py-1.5 rounded-lg text-sm transition-colors; }
+  .input { @apply bg-[#161b27] border border-slate-700 rounded-lg px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-blue-500 transition-colors w-full; }
+  .nav-item { @apply flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-slate-400 hover:text-white hover:bg-slate-700/40 transition-colors cursor-pointer; }
+  .nav-item-active { @apply bg-blue-600/20 text-blue-400 border border-blue-500/30; }
+}
+
+.prose-agent { @apply text-slate-200 leading-relaxed text-sm; }
+.prose-agent h1, .prose-agent h2, .prose-agent h3 { @apply text-white font-semibold mt-3 mb-2; }
+.prose-agent h1 { @apply text-lg; }
+.prose-agent h2 { @apply text-base; }
+.prose-agent p { @apply mb-2; }
+.prose-agent ul, .prose-agent ol { @apply ml-4 mb-2; }
+.prose-agent li { @apply mb-0.5; }
+.prose-agent code { @apply bg-slate-800 px-1.5 py-0.5 rounded text-xs font-mono text-green-300; }
+.prose-agent pre { @apply bg-slate-900 border border-slate-700 rounded-lg p-3 overflow-x-auto my-2; }
+.prose-agent pre code { @apply bg-transparent p-0 text-xs; }
+.prose-agent strong { @apply text-white font-semibold; }
+.prose-agent a { @apply text-blue-400 hover:underline; }
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in { animation: fadeSlideIn 0.25s ease-out; }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.animate-pulse-dot { animation: pulse-dot 1.2s infinite; }
