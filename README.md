@@ -1,4 +1,4 @@
-# Autonomous AI Agent System
+# Autonomous AI Agent 
 
 A self-learning AI agent that accepts natural language tasks, executes them step-by-step, detects capability gaps, and writes its own new tools — which a human approves before they're used.
 
